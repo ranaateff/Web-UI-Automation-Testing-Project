@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true" name="R:/fromC/Automation_exercise-main/Automation_exercise-main">
+        <classes>
+            <class name="tests.RegisterLoginTest">
+                <methods>
+                    <include name="testRegisterUser"/>
+                    <include name="testLoginWithCorrectCredentials"/>
+                    <include name="testLoginWithIncorrectCredentials"/>
+                    <include name="testLogoutUser"/>
+                    <include name="testRegisterWithExistingEmail"/>
+                    <include name="ContactUs"/>
+                    <include name="testCase"/>
+                    <include name="allProducts"/>
+                    <include name="search"/>
+                    <include name="verifySubscription"/>
+
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
